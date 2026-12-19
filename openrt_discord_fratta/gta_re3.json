@@ -1,0 +1,47 @@
+{
+  "id": "gta_re3",
+  "name": "Grand Theft Auto III",
+  "version": "1.0.0",
+  "author": "vicenteinakicortes",
+  "uploader": "fratta",
+  "source": "openrt_discord_fratta",
+  "category": "Games",
+  "description": "this is a port for Windows RT 8.1 devices. i tested this on a Microsoft Lumia 435 with Windows RT 8.1 and Works fine but you can test with a Surface RT or another Windows RT 8.1. mouse is not working because i used XInput and is partially working. credits Rockstar Games and Take Two Interactive and Rockstar North for the game and copyright",
+  "dateOriginal": "2023-07-06",
+  "dateSource": "2026-12-19",
+  "size": "1288490188",
+  "dependencies": [],
+  "instructionSteps": [
+  ],
+  "isImmersive": false,
+  "links": [
+    "https://archive.org/details/grand-theft-auto-iii-re-3-windows-rt-8.1",
+    "https://github.com/vicenteicc2008/re3"
+  ],
+  "architecture": "arm32",
+  "installParameters": [
+  ],
+  "DownloadPath": "Grand Theft Auto III (re3) Windows RT 8.1.zip",
+  "fileType": "zip",
+  "uninstallParameters": [
+  ],
+  "isPortable": yes,
+  "compatibility": [
+    "8.0",
+    "8.1",
+    "10",
+    "11"
+  ],
+  "iconUrl": "https://github.com/Jai-JAP/re-GTA/raw/re3/res/images/logo_1024.png?raw=true",
+  "screenshots": [
+    "https://user-images.githubusercontent.com/1521437/107704085-fbdabd00-6cbc-11eb-8406-8951a80ccb16.png",
+    "https://user-images.githubusercontent.com/1521437/107703339-cbdeea00-6cbb-11eb-8f0b-07daa105d470.png",
+    "https://user-images.githubusercontent.com/1521437/107703343-cd101700-6cbb-11eb-9ccd-012cb90524b7.png",
+    "https://user-images.githubusercontent.com/1521437/107703348-d00b0780-6cbb-11eb-8afd-054249c2b95e.png"
+  ],
+  "downloadUrl": "https://archive.org/download/grand-theft-auto-iii-re-3-windows-rt-8.1/Grand%20Theft%20Auto%20III%20%28re3%29%20Windows%20RT%208.1.zip",
+  "language": [
+    "en-US"
+  ],
+  "isTrial": false
+}
