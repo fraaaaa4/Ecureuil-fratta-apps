@@ -1,0 +1,45 @@
+{
+  "id": "fruit_ninja_32",
+  "name": "Fruit Ninja (win32)",
+  "version": "1.1.0",
+  "author": "_max_rm",
+  "uploader": "fratta",
+  "source": "openrt_discord_fratta",
+  "category": "Games",
+  "description": "Fruit Ninja is an arcade game that challenges your slicing skills. Swipe to cut watermelons, oranges, pineapples and other fruits while avoiding bombs. Play with speed and precision!",
+  "dateOriginal": "2026-08-15",
+  "dateSource": "2026-12-19",
+  "size": "63229132",
+  "dependencies": [
+  ],
+  "instructionSteps": [
+    "Place FruitNinja.ini next to the executable to control mouse cursor visibility",
+    "ShowCursor=1 aka cursor visible over game",
+    "ShowCursor=0 aka cursor hidden"
+  ],
+  "isImmersive": false,
+  "links": [
+    "https://github.com/Max-RM/FruitNinja"
+  ],
+  "architecture": "x86-32",
+  "installParameters": [
+  ],
+  "DownloadPath": "FruitNinja.exe",
+  "fileType": "zip",
+  "uninstallParameters": [
+  ],
+  "isPortable": yes,
+  "compatibility": [
+    "10",
+    "11"
+  ],
+  "iconUrl": "https://cdn.brandfetch.io/id3WVpgqNY/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1745312028503",
+  "screenshots": [
+    "https://media.discordapp.net/attachments/1538082906365497425/1538082906679812127/IMG_20260815_121208_027.jpg?ex=6b277fd5&is=6b262e55&hm=b26acae2377d390d9b74e0b9857534fbf2e77b28efc16b4e36158d105e95d87d&format=png&width=2048&height=1352",
+  ],
+  "downloadUrl": "https://github.com/Max-RM/FruitNinja/releases/download/1.1.0.0_0/FruitNinja-win-x86.zip",
+  "language": [
+    "en-US"
+  ],
+  "isTrial": false
+}
