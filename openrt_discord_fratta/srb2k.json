@@ -1,0 +1,51 @@
+{
+  "id": "srb2k",
+  "name": "Sonic Robo Blast 2 Kart",
+  "version": "1.0.0",
+  "author": "breakgimme",
+  "uploader": "fratta",
+  "source": "openrt_discord_fratta",
+  "category": "Games",
+  "description": "READ INSTRUCTION STEPS. SRB2Kart-Saturn is a modification of SRB2Kart with a focus on new Features, Fixes, Optimizations and general Improvements, all while retaining 100% compatibility with vanilla SRB2Kart. SRB2Kart is a kart racing mod based on the 3D Sonic the Hedgehog fangame Sonic Robo Blast 2, based on a modified version of Doom Legacy.",
+  "dateOriginal": "2026-09-21",
+  "dateSource": "2026-12-19",
+  "size": "8136949",
+  "dependencies": [
+    "https://github.com/STJr/Kart-Public/releases/download/v1.6/AssetsLinuxOnly.zip",
+    "https://github.com/Indev450/SRB2Kart-Saturn/releases/download/v10/Saturn-Extra-Files-v10.zip"
+  ],
+  "instructionSteps": [
+    "Download and extract alongside the game files the Link 1 and Link 2",
+    "To run it on RT 8.1 you might need also Link 3",
+    "Only for testing, to remove: I've put them in Dependencies, look at what happens"
+  ],
+  "isImmersive": false,
+  "links": [
+    "https://github.com/Indev450/SRB2Kart-Saturn/releases/download/v10/Saturn-Extra-Files-v10.zip",
+    "https://github.com/STJr/Kart-Public/releases/download/v1.6/AssetsLinuxOnly.zip",
+    "https://github.com/armdevvel/mxe-SHARED/blob/master/resources/WinUCRT.zip"
+  ],
+  "architecture": "arm32",
+  "installParameters": [
+  ],
+  "DownloadPath": "srb2kart-saturn.zip",
+  "fileType": "zip",
+  "uninstallParameters": [
+  ],
+  "isPortable": yes,
+  "compatibility": [
+    "8.0",
+    "8.1",
+    "10",
+    "11"
+  ],
+  "iconUrl": "https://images.launchbox-app.com/631e89e2-83f2-4610-a7c9-4ce636cd088c.png",
+  "screenshots": [
+    "https://media.discordapp.net/attachments/1551643905508773998/1551643905878138971/srb2kart.PNG?ex=6b27653f&is=6b2613bf&hm=76634eb337f5904ac2d5ce2b35c0898ec975a3b27e974d5cc772190793a5a5bc&format=webp&quality=lossless"
+  ],
+  "downloadUrl": "https://cdn.discordapp.com/attachments/1551643905508773998/1551643906310148206/srb2kart-saturn.zip?ex=6b27653f&is=6b2613bf&hm=7d8a4ad175bded6ccf24c1cf9fe54562d5540c74e8bfd1f24107cbe31db1834d&",
+  "language": [
+    "en-US"
+  ],
+  "isTrial": false
+}
