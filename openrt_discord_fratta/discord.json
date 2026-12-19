@@ -1,0 +1,45 @@
+{
+  "id": "discord",
+  "name": "Discord Messenger",
+  "version": "1.11",
+  "author": "ricol03",
+  "uploader": "fratta",
+  "source": "openrt_discord_fratta",
+  "category": "Tools",
+  "description": "Discord Messenger is a messenger application designed to be compatible with Discord, while being backwards compatible with down to Windows 2000 (although support for even older versions has been attempted).",
+  "dateOriginal": "2026-11-13",
+  "dateSource": "2026-12-19",
+  "size": "10590617",
+  "dependencies": [
+    "#EC?openrt_fratta#vcredist"
+  ],
+  "instructionSteps": [
+  ],
+  "isImmersive": false,
+  "links": [
+    "https://github.com/ricol03/dm-Arm32",
+    "https://iprogramincpp.com/discordmessenger"
+  ],
+  "architecture": "arm32",
+  "installParameters": [
+  ],
+  "DownloadPath": "DiscordMessenger.exe",
+  "fileType": "exe",
+  "uninstallParameters": [
+  ],
+  "isPortable": true,
+  "compatibility": [
+    "8.1",
+    "10",
+    "11"
+  ],
+  "iconUrl": "https://avatars.githubusercontent.com/u/167699978?s=60&v=4",
+  "screenshots": [
+    "https://media.discordapp.net/attachments/1383023356718088265/1383023356927938688/ss_10-2.png?ex=6b27a75f&is=6b2655df&hm=e9715275a4b2c2428d02700b905019519aaf538229be788beec58f4040793707&format=png&quality=lossless"
+  ],
+  "downloadUrl": "https://github.com/ricol03/dm-Arm32/releases/download/v1.11/discordmessenger_arm32_v1.11.zip",
+  "language": [
+    "en-US"
+  ],
+  "isTrial": false
+}
