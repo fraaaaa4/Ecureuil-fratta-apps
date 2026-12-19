@@ -1,0 +1,41 @@
+{
+  "id": "vcredist",
+  "name": "vcredist_arm",
+  "version": "2017",
+  "author": "Microsoft Corporation",
+  "uploader": "fratta",
+  "source": "openrt_fratta",
+  "category": "Utilities",
+  "description": "VCRedist includes important DLLs, such as VCRUNTIME140.dll. It's fundamental to run certain apps on Windows RT.",
+  "dateOriginal": "2017-01-01",
+  "dateSource": "2026-10-06",
+  "size": "2726297",
+  "dependencies": [],
+  "instructionSteps": [
+  ],
+  "isImmersive": false,
+  "links": [
+  ],
+  "architecture": "arm32",
+  "installParameters": [
+  ],
+  "DownloadPath": "vcredist_arm_vs2017.exe",
+  "fileType": "exe",
+  "uninstallParameters": [
+  ],
+  "isPortable": false,
+  "compatibility": [
+    "8.0",
+    "8.1",
+    "10",
+    "11"
+  ],
+  "iconUrl": "https://img.utdstc.com/icon/d34/a74/d34a74281538887e01059f9801d0a1f14bfcebc6eb10a6371e5a97be500f0bb8:200",
+  "screenshots": [
+  ],
+  "downloadUrl": "https://files.open-rt.party/Software/Redistributables/VCRedist/vcredist_arm_vs2017.exe",
+  "language": [
+    "en-US"
+  ],
+  "isTrial": false
+}
