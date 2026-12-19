@@ -13,7 +13,7 @@
   "dependencies": [],
   "instructionSteps": [
   ],
-  "isImmersive": false,
+  "isImmersive": true,
   "links": [
     "https://discord.com/invite/Rd2eKXTATY",
     "https://github.com/trungnt2910/tailgate"
@@ -21,7 +21,7 @@
   "architecture": "arm32",
   "installParameters": [
   ],
-  "DownloadPath": "tailgate-uwp-armv7-Release.zip",
+  "DownloadPath": "Tailgate.appx",
   "fileType": "zip",
   "uninstallParameters": [
   ],
