@@ -1,0 +1,45 @@
+{
+  "id": "pvz_arm64",
+  "name": "Plants vs Zombies (ARM64)",
+  "version": "1.0.0",
+  "author": "_max_rm",
+  "uploader": "fratta",
+  "source": "openrt_discord_fratta",
+  "category": "Games",
+  "description": "Zombies are invading your home, and the only defense is your arsenal of plants! Armed with an alien nursery-worth of zombie-zapping plants like peashooters and cherry bombs, you'll need to think fast and plant faster to stop dozens of types of zombies dead in their tracks.",
+  "dateOriginal": "2026-08-17",
+  "dateSource": "2026-12-19",
+  "size": "99405004",
+  "dependencies": [
+  ],
+  "instructionSteps": [
+  ],
+  "isImmersive": false,
+  "links": [
+    "https://github.com/Max-RM/PlantsVsZombies"
+  ],
+  "architecture": "arm32",
+  "installParameters": [
+  ],
+  "DownloadPath": "PvZ_win-arm64.zip",
+  "fileType": "zip",
+  "uninstallParameters": [
+  ],
+  "isPortable": yes,
+  "compatibility": [
+    "10",
+    "11"
+  ],
+  "iconUrl": "https://getdrawings.com/free-icon/plants-vs-zombies-icon-72.jpg",
+  "screenshots": [
+    "https://media.discordapp.net/attachments/1538939435536752670/1538939435901780120/IMG_20260817_205515_339.png?ex=6b2751c9&is=6b260049&hm=17ad3ffe8ede50e945f2aa840a4ea229c6f22c8231212c6c5ae9f40eba9293c6&format=png&quality=lossless",
+    "https://media.discordapp.net/attachments/1538939435536752670/1538939436321083552/IMG_20260817_205514_864.png?ex=6b2751c9&is=6b260049&hm=ed7b8d2b8145fea49f663e1b3ac51bf5489c37a418af59ca969b037fec21d3ec&format=png&quality=lossless",
+    "https://media.discordapp.net/attachments/1538939435536752670/1538939436711284756/IMG_20260817_205515_179.png?ex=6b2751c9&is=6b260049&hm=2e1c70a8bd279f14d46cfa456274635fc6348bca3c7933e0ce460e0ffc2e5717&format=png&quality=lossless"
+    
+  ],
+  "downloadUrl": "https://github.com/Max-RM/PlantsVsZombies/releases/download/0.14.0/PvZ_win-arm64.zip",
+  "language": [
+    "en-US"
+  ],
+  "isTrial": false
+}
