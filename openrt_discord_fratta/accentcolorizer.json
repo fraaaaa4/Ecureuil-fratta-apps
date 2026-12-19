@@ -1,0 +1,45 @@
+{
+  "id": "accentcolorizer",
+  "name": "Accent Colorizer",
+  "version": "1.2.0",
+  "author": "ricol03",
+  "uploader": "fratta",
+  "source": "openrt_discord_fratta",
+  "category": "Games",
+  "description": "AccentColorizer patches Windows theme data in-memory and recolorizes everything as soon as you change the accent color.",
+  "dateOriginal": "2023-12-23",
+  "dateSource": "2026-12-19",
+  "size": "87552",
+  "dependencies": [
+  ],
+  "instructionSteps": [
+    "On RT 8.1 it needs libc++.dll"
+  ],
+  "isImmersive": false,
+  "links": [
+    "https://github.com/ricol03/AccentColorizer-Arm32"
+  ],
+  "architecture": "arm32",
+  "installParameters": [
+  ],
+  "DownloadPath": "AccentColorizer-Arm32.exe",
+  "fileType": "exe",
+  "uninstallParameters": [
+  ],
+  "isPortable": true,
+  "compatibility": [
+    "8.1",
+    "10",
+    "11"
+  ],
+  "iconUrl": "https://cdn2.steamgriddb.com/file/sgdb-cdn/icon_thumb/7b7a53e239400a13bd6be6c91c4f6c4e.png",
+  "screenshots": [
+    "https://media.discordapp.net/attachments/1188237697366630542/1562768284619771984/1f59a9e2436ddf14.PNG?ex=6b27a7e1&is=6b265661&hm=f91149cbd8bf653a8d7057d68d05f9098748ff98619ec2a49c06b23c80a10475&format=png&quality=lossless",
+    "https://github.com/ricol03/AccentColorizer-Arm32/raw/master/win10_15035.png?raw=true"
+  ],
+  "downloadUrl": "https://github.com/ricol03/AccentColorizer-Arm32/releases/download/v1.2.0/AccentColorizer-Arm32.exe",
+  "language": [
+    "en-US"
+  ],
+  "isTrial": false
+}
