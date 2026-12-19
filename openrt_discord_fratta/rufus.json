@@ -9,7 +9,7 @@
   "description": "Rufus is a free and open source utility that helps format and create bootable USB flash drives from bootable ISOs. It supports Windows, Linux, UEFI and other systems, and can be used for various purposes such as installation, repair or low-level work.",
   "dateOriginal": "2025-07-20",
   "dateSource": "2026-12-19",
-  "size": "8808038",
+  "size": "4760535",
   "dependencies": [
   ],
   "instructionSteps": [
