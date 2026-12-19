@@ -24,5 +24,18 @@
     "authorLink": ["https://github.com/fraaaaa4", "https://files.open-rt.party/.hidden/about.html"],
     "dateCreated": "2026-10-06",
     "isLocal": false
+  },
+    {
+    "id": "openrt_discord_fratta",
+    "name": "OpenRT Discord Fratta source (UNOFFICIAL)",
+    "description": "This is the unofficial OpenRT Discord serversource for Ecureuil, made by Fratta, the developer of Ecureuil. All links are property of the original author, and stuff is of their property. This is just a link mirror. I haven't tested all the apps, so I don't know well what are the dependencies needed, and on which Windows version they're compatible. Same thing for screenshots, aka that I haven't took them directly on the RT, but I just took the ones available on the server.",
+    "categories": ["Utilities", "Games", "Multimedia", "Development", "Network", "Productivity"],
+    "url": "https://fraaaaa4.github.io/Ecureuil-fratta-apps/source-name-index.json",
+    "originalURL": "https://discord.com/invite/VW75GmWa95",
+    "iconUrl": "https://avatars.githubusercontent.com/u/84676916?s=200&v=4",
+    "author": "fratta",
+    "authorLink": ["https://github.com/fraaaaa4", "https://open-rt.gitbook.io/open-surfacert"],
+    "dateCreated": "2026-12-19",
+    "isLocal": false
   }
 ]
