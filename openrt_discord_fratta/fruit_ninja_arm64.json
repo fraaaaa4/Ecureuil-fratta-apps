@@ -1,6 +1,6 @@
 {
-  "id": "fruit_ninja_arm32",
-  "name": "Fruit Ninja (arm32)",
+  "id": "fruit_ninja_arm64",
+  "name": "Fruit Ninja (arm64)",
   "version": "1.1.0",
   "author": "_max_rm",
   "uploader": "fratta",
