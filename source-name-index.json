@@ -2580,6 +2580,45 @@
     "isTrial": false
   },
   {
+    "id": "rufus_rt",
+    "name": "Rufus",
+    "version": "4.9",
+    "author": "pinguin2001",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Tools",
+    "description": "Rufus is a free and open source utility that helps format and create bootable USB flash drives from bootable ISOs. It supports Windows, Linux, UEFI and other systems, and can be used for various purposes such as installation, repair or low-level work.",
+    "dateOriginal": "2025-07-20",
+    "dateSource": "2026-12-19",
+    "size": "8808038",
+    "dependencies": [],
+    "instructionSteps": [],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/wmjb/rufus"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "rufus_4.9.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "8.1",
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://rufus.ie/pics/rufus-128.png",
+    "screenshots": [
+      "https://media.discordapp.net/attachments/1396560130543190106/1396560131071803412/Screenshot_1.png?ex=6b27763a&is=6b2624ba&hm=9f727498e25e2d609720b5ebe232cd59298781c80fc5ad416ac661cd82ec8b28&format=png&quality=lossless"
+    ],
+    "downloadUrl": "https://cdn.discordapp.com/attachments/1396560130543190106/1396560131763732590/rufus_4.9.exe?ex=6b27763a&is=6b2624ba&hm=582e38e740a0f944f6a8d7eeb341c4c65874528087891312a7db288365cd1a98&",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
     "id": "srb2k",
     "name": "Sonic Robo Blast 2 Kart",
     "version": "1.0.0",
