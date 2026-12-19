@@ -1,0 +1,44 @@
+{
+  "id": "rtdeck_server",
+  "name": "RTDeck Servevr",
+  "version": "0.1.0",
+  "author": "juliancz-a",
+  "uploader": "fratta",
+  "source": "openrt_discord_fratta",
+  "category": "Games",
+  "description": "RTDeck is a simple, two-way macro pad and Stream Deck clone system built entirely in Python. It pairs a Windows 11 (x64) PC Server with a Windows RT 8.1 (ARM32) Tablet Client (such as the original Microsoft Surface RT) over local TCP/IP sockets. This is the server to run on your main PC",
+  "dateOriginal": "2026-08-09",
+  "dateSource": "2026-12-19",
+  "size": "10108272",
+  "dependencies": [
+  ],
+  "instructionSteps": [
+    "Download Python 3.10+",
+    "Install these: pip install customtkinter Pillow pyautogui psutil pywin32 pycaw comtypes winsdk pywinstyles"
+  ],
+  "isImmersive": false,
+  "links": [
+    "https://github.com/juliancz-a/RTDeck"
+  ],
+  "architecture": "x86-64",
+  "installParameters": [
+  ],
+  "DownloadPath": "RTDeckServer_x64_0.1.0.exe",
+  "fileType": "exe",
+  "uninstallParameters": [
+  ],
+  "isPortable": yes,
+  "compatibility": [
+    "10",
+    "11"
+  ],
+  "iconUrl": "https://avatars.githubusercontent.com/u/46174079?v=4",
+  "screenshots": [
+    "https://github.com/juliancz-a/RTDeck/raw/main/assets/gui_server_example.png",
+  ],
+  "downloadUrl": "https://github.com/juliancz-a/RTDeck/releases/download/0.1.0/RTDeckServer_x64_0.1.0.exe",
+  "language": [
+    "en-US"
+  ],
+  "isTrial": false
+}
