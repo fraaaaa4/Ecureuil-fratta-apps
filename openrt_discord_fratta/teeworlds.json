@@ -23,7 +23,7 @@
   "architecture": "arm32",
   "installParameters": [
   ],
-  "DownloadPath": "teeworlds_0.6.5_winrt.zip",
+  "DownloadPath": "teeworlds.exe",
   "fileType": "zip",
   "uninstallParameters": [
   ],
