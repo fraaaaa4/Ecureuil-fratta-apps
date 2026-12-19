@@ -21,7 +21,7 @@
   "architecture": "x86-32",
   "installParameters": [
   ],
-  "DownloadPath": "PvZ_win-x86.zip",
+  "DownloadPath": "PvZ.exe",
   "fileType": "zip",
   "uninstallParameters": [
   ],
