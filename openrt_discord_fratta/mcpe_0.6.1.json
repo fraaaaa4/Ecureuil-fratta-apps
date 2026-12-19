@@ -23,7 +23,7 @@
   "architecture": "arm32",
   "installParameters": [
   ],
-  "DownloadPath": "MCPE_WindowsRT.zip",
+  "DownloadPath": "MinecraftWinARM32_D3D11.exe",
   "fileType": "zip",
   "uninstallParameters": [
   ],
