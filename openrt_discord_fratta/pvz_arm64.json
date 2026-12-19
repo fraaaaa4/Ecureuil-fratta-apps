@@ -18,7 +18,7 @@
   "links": [
     "https://github.com/Max-RM/PlantsVsZombies"
   ],
-  "architecture": "arm32",
+  "architecture": "arm64",
   "installParameters": [
   ],
   "DownloadPath": "PvZ_win-arm64.zip",
