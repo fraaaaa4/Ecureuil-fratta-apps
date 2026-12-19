@@ -25,7 +25,7 @@
   "fileType": "zip",
   "uninstallParameters": [
   ],
-  "isPortable": yes,
+  "isPortable": "yes",
   "compatibility": [
     "10",
     "11"
