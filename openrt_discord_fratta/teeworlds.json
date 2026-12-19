@@ -1,0 +1,48 @@
+{
+  "id": "teeworlds",
+  "name": "Teeworlds",
+  "version": "0.6.5",
+  "author": "samyryu",
+  "uploader": "fratta",
+  "source": "openrt_discord_fratta",
+  "category": "Games",
+  "description": "A native port of Teeworlds v0.6.5 for Microsoft Surface RT and Windows RT 8.1 ARM32 devices, featuring OpenGL rendering over Direct3D 9 via SciTech GLDirect 5.0, client and dedicated server builds, custom RCON commands, and tailored rendering fixes for Tegra 3.",
+  "dateOriginal": "2026-09-25",
+  "dateSource": "2026-12-19",
+  "size": "14994636",
+  "dependencies": [],
+  "instructionSteps": [
+    "Copy the entire dist/ folder",
+    "Sign teeworlds.exe and teeworlds_server.exe files",
+    "Launch teeworlds.exe"
+  ],
+  "isImmersive": false,
+  "links": [
+    "https://github.com/SamuraiArtem/teeworlds-0.6.5-windowsrt",
+  ],
+  "architecture": "arm32",
+  "installParameters": [
+  ],
+  "DownloadPath": "teeworlds_0.6.5_winrt.zip",
+  "fileType": "zip",
+  "uninstallParameters": [
+  ],
+  "isPortable": yes,
+  "compatibility": [
+    "8.0",
+    "8.1",
+    "10",
+    "11"
+  ],
+  "iconUrl": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f35be703-4bae-462c-9894-764e52ad0659/d3k4nmu-d8798e5e-220d-4bc4-b9af-adabc94c1183.png/v1/fill/w_256,h_256/teeworlds_icon_by_alucryd_d3k4nmu-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MjU2IiwicGF0aCI6IlwvZlwvZjM1YmU3MDMtNGJhZS00NjJjLTk4OTQtNzY0ZTUyYWQwNjU5XC9kM2s0bm11LWQ4Nzk4ZTVlLTIyMGQtNGJjNC1iOWFmLWFkYWJjOTRjMTE4My5wbmciLCJ3aWR0aCI6Ijw9MjU2In1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.k6O6famUu53hwp1umFfbYfSPkcAFdrNtSJH-bUdJhRE",
+  "screenshots": [
+    "https://cdn.discordapp.com/attachments/1552915956110467132/1552915957360627752/photo_3_2026-09-25_16-32-27.jpg?ex=6b2768b0&is=6b261730&hm=7247bdeafe315ba18dfd650063987c508dbf11fd8426e5b9bcff0710a38fc01a&",
+    "https://cdn.discordapp.com/attachments/1552915956110467132/1552915959340335225/photo_1_2026-09-25_16-32-27.jpg?ex=6b2768b0&is=6b261730&hm=3093f7b4a746ff8d473044ba4dd8837e9dcca83a642325e2811957563bd82ae2&",
+    "https://cdn.discordapp.com/attachments/1552915956110467132/1552915960321679471/photo_2_2026-09-25_16-32-27.jpg?ex=6b2768b0&is=6b261730&hm=2f88d53fb911215d2f3408108da32d9d094e1ed91f68c77fea075354e8af5992&"
+  ],
+  "downloadUrl": "https://cdn.discordapp.com/attachments/1552915956110467132/1552915961269588028/teeworlds_0.6.5_winrt.zip?ex=6b2768b0&is=6b261730&hm=5274c6a47c588d43aea32ae2d6190e24147f14e9c03afaf0a2e93b14c8976b10&",
+  "language": [
+    "en-US"
+  ],
+  "isTrial": false
+}
