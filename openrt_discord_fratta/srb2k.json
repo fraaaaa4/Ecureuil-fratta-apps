@@ -28,7 +28,7 @@
   "architecture": "arm32",
   "installParameters": [
   ],
-  "DownloadPath": "srb2kart-saturn.zip",
+  "DownloadPath": "srb2kart-saturn_32bit.exe",
   "fileType": "zip",
   "uninstallParameters": [
   ],
