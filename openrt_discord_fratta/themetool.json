@@ -1,0 +1,44 @@
+{
+  "id": "themetool",
+  "name": "ThemeTool",
+  "version": "2.2.0",
+  "author": "kristibek",
+  "uploader": "fratta",
+  "source": "openrt_discord_fratta",
+  "category": "Tools",
+  "description": "This is an ARM32 port of the SecureUxTheme utility. Please note that you need to use (and therefore hook) Explorer in order to change themes since both ThemeTool and Settings currently crash when applying (but not when patching) custom themes. If you want to build the ThemeTool or ThemeLib yourself you need to build SecureUxTheme for all architectures (x86/x64/ARM/ARM64) before building ThemeTool/ThemeLib for ARM. Debug builds are currently broken.",
+  "dateOriginal": "2025-04-04",
+  "dateSource": "2026-12-19",
+  "size": "1656750",
+  "dependencies": [
+  ],
+  "instructionSteps": [
+  ],
+  "isImmersive": false,
+  "links": [
+    "https://github.com/Max-RM/AngryBirds"
+  ],
+  "architecture": "arm32",
+  "installParameters": [
+  ],
+  "DownloadPath": "ThemeTool.exe",
+  "fileType": "zip",
+  "uninstallParameters": [
+  ],
+  "isPortable": true,
+  "compatibility": [
+    "8.0",
+    "8.1",
+    "10"
+  ],
+  "iconUrl": "https://syimg.3dmgame.com/uploadimg/ico/2017/0503/1493794574758930.jpg",
+  "screenshots": [
+    "https://github.com/armdevvel/SecureUxTheme/raw/legacy-winarm32/resources/screenshot_themetool.png",
+    "https://github.com/armdevvel/SecureUxTheme/raw/legacy-winarm32/resources/screenshot.png"
+  ],
+  "downloadUrl": "https://github.com/armdevvel/SecureUxTheme/releases/download/v2.2.0-arm32/ThemeToolARM32.zip",
+  "language": [
+    "en-US"
+  ],
+  "isTrial": false
+}
