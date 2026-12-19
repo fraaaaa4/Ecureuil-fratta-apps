@@ -1876,5 +1876,844 @@
       "en-US"
     ],
     "isTrial": false
+  },
+  {
+    "id": "angry_birds_32",
+    "name": "Angry Birds (win32)",
+    "version": "1.5.3",
+    "author": "_max_rm",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "Angry Birds is a physics-based puzzle video game series where players use a slingshot to launch birds at pigs' structures to defeat the pigs and retrieve stolen eggs.",
+    "dateOriginal": "2026-08-14",
+    "dateSource": "2026-12-19",
+    "size": "22439526",
+    "dependencies": [],
+    "instructionSteps": [],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/Max-RM/AngryBirds"
+    ],
+    "architecture": "x86-32",
+    "installParameters": [],
+    "DownloadPath": "AngryBirds_win-arm\\AngryBirds.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://cdn2.steamgriddb.com/file/sgdb-cdn/icon_thumb/7b7a53e239400a13bd6be6c91c4f6c4e.png",
+    "screenshots": [
+      "https://private-user-images.githubusercontent.com/81485476/646717742-e51766db-07d2-4349-a4d7-dc161688acb8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc2Nzk2NzMsIm5iZiI6MTc5NzY3OTM3MywicGF0aCI6Ii84MTQ4NTQ3Ni82NDY3MTc3NDItZTUxNzY2ZGItMDdkMi00MzQ5LWE0ZDctZGMxNjE2ODhhY2I4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjE5VDExMjI1M1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWFmYjNiYmI1NGEzN2U3ZTQwMGI1N2NhNjQ5YzVjODAyYTBlNWVhOTM2M2JlM2U2YmRjOTg2ZDFkNDFmNDIzYzEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.KqzTTf_0dbtxiZzN8_HTZC32Zpy7NZjoLpUC6gfbqGM"
+    ],
+    "downloadUrl": "https://github.com/Max-RM/AngryBirds/releases/download/1.5.3.0.0_2/AngryBirds_win-x86.zip",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "angry_birds_64",
+    "name": "Angry Birds",
+    "version": "1.5.3",
+    "author": "_max_rm",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "Angry Birds is a physics-based puzzle video game series where players use a slingshot to launch birds at pigs' structures to defeat the pigs and retrieve stolen eggs.",
+    "dateOriginal": "2026-08-14",
+    "dateSource": "2026-12-19",
+    "size": "22439526",
+    "dependencies": [],
+    "instructionSteps": [],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/Max-RM/AngryBirds"
+    ],
+    "architecture": "x86-64",
+    "installParameters": [],
+    "DownloadPath": "AngryBirds_win-arm\\AngryBirds.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://cdn2.steamgriddb.com/file/sgdb-cdn/icon_thumb/7b7a53e239400a13bd6be6c91c4f6c4e.png",
+    "screenshots": [
+      "https://private-user-images.githubusercontent.com/81485476/646717742-e51766db-07d2-4349-a4d7-dc161688acb8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc2Nzk2NzMsIm5iZiI6MTc5NzY3OTM3MywicGF0aCI6Ii84MTQ4NTQ3Ni82NDY3MTc3NDItZTUxNzY2ZGItMDdkMi00MzQ5LWE0ZDctZGMxNjE2ODhhY2I4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjE5VDExMjI1M1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWFmYjNiYmI1NGEzN2U3ZTQwMGI1N2NhNjQ5YzVjODAyYTBlNWVhOTM2M2JlM2U2YmRjOTg2ZDFkNDFmNDIzYzEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.KqzTTf_0dbtxiZzN8_HTZC32Zpy7NZjoLpUC6gfbqGM"
+    ],
+    "downloadUrl": "https://github.com/Max-RM/AngryBirds/releases/download/1.5.3.0.0_2/AngryBirds_win-x64.zip",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "angry_birds_arm32",
+    "name": "Angry Birds (arm32)",
+    "version": "1.5.3",
+    "author": "_max_rm",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "Angry Birds is a physics-based puzzle video game series where players use a slingshot to launch birds at pigs' structures to defeat the pigs and retrieve stolen eggs.",
+    "dateOriginal": "2026-08-14",
+    "dateSource": "2026-12-19",
+    "size": "60817408",
+    "dependencies": [],
+    "instructionSteps": [],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/Max-RM/AngryBirds"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "AngryBirds_win-arm\\AngryBirds.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://cdn2.steamgriddb.com/file/sgdb-cdn/icon_thumb/7b7a53e239400a13bd6be6c91c4f6c4e.png",
+    "screenshots": [
+      "https://private-user-images.githubusercontent.com/81485476/646717742-e51766db-07d2-4349-a4d7-dc161688acb8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc2Nzk2NzMsIm5iZiI6MTc5NzY3OTM3MywicGF0aCI6Ii84MTQ4NTQ3Ni82NDY3MTc3NDItZTUxNzY2ZGItMDdkMi00MzQ5LWE0ZDctZGMxNjE2ODhhY2I4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjE5VDExMjI1M1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWFmYjNiYmI1NGEzN2U3ZTQwMGI1N2NhNjQ5YzVjODAyYTBlNWVhOTM2M2JlM2U2YmRjOTg2ZDFkNDFmNDIzYzEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.KqzTTf_0dbtxiZzN8_HTZC32Zpy7NZjoLpUC6gfbqGM"
+    ],
+    "downloadUrl": "https://github.com/Max-RM/AngryBirds/releases/download/1.5.3.0.0_2/AngryBirds_win-arm.zip",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "angry_birds_arm64",
+    "name": "Angry Birds (arm64)",
+    "version": "1.5.3",
+    "author": "_max_rm",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "Angry Birds is a physics-based puzzle video game series where players use a slingshot to launch birds at pigs' structures to defeat the pigs and retrieve stolen eggs.",
+    "dateOriginal": "2026-08-14",
+    "dateSource": "2026-12-19",
+    "size": "22439526",
+    "dependencies": [],
+    "instructionSteps": [],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/Max-RM/AngryBirds"
+    ],
+    "architecture": "arm64",
+    "installParameters": [],
+    "DownloadPath": "AngryBirds_win-arm\\AngryBirds.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://cdn2.steamgriddb.com/file/sgdb-cdn/icon_thumb/7b7a53e239400a13bd6be6c91c4f6c4e.png",
+    "screenshots": [
+      "https://private-user-images.githubusercontent.com/81485476/646717742-e51766db-07d2-4349-a4d7-dc161688acb8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc2Nzk2NzMsIm5iZiI6MTc5NzY3OTM3MywicGF0aCI6Ii84MTQ4NTQ3Ni82NDY3MTc3NDItZTUxNzY2ZGItMDdkMi00MzQ5LWE0ZDctZGMxNjE2ODhhY2I4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjE5VDExMjI1M1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWFmYjNiYmI1NGEzN2U3ZTQwMGI1N2NhNjQ5YzVjODAyYTBlNWVhOTM2M2JlM2U2YmRjOTg2ZDFkNDFmNDIzYzEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.KqzTTf_0dbtxiZzN8_HTZC32Zpy7NZjoLpUC6gfbqGM"
+    ],
+    "downloadUrl": "https://github.com/Max-RM/AngryBirds/releases/download/1.5.3.0.0_2/AngryBirds_win-arm64.zip",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "fruit_ninja_32",
+    "name": "Fruit Ninja (win32)",
+    "version": "1.1.0",
+    "author": "_max_rm",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "Fruit Ninja is an arcade game that challenges your slicing skills. Swipe to cut watermelons, oranges, pineapples and other fruits while avoiding bombs. Play with speed and precision!",
+    "dateOriginal": "2026-08-15",
+    "dateSource": "2026-12-19",
+    "size": "90806681",
+    "dependencies": [],
+    "instructionSteps": [
+      "Place FruitNinja.ini next to the executable to control mouse cursor visibility",
+      "ShowCursor=1 aka cursor visible over game",
+      "ShowCursor=0 aka cursor hidden"
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/Max-RM/FruitNinja"
+    ],
+    "architecture": "x86-32",
+    "installParameters": [],
+    "DownloadPath": "FruitNinja.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://cdn.brandfetch.io/id3WVpgqNY/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1745312028503",
+    "screenshots": [
+      "https://media.discordapp.net/attachments/1538082906365497425/1538082906679812127/IMG_20260815_121208_027.jpg?ex=6b277fd5&is=6b262e55&hm=b26acae2377d390d9b74e0b9857534fbf2e77b28efc16b4e36158d105e95d87d&format=png&width=2048&height=1352"
+    ],
+    "downloadUrl": "https://github.com/Max-RM/FruitNinja/releases/download/1.1.0.0_0/FruitNinja-win-x86.zip",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "fruit_ninja_64",
+    "name": "Fruit Ninja",
+    "version": "1.1.0",
+    "author": "_max_rm",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "Fruit Ninja is an arcade game that challenges your slicing skills. Swipe to cut watermelons, oranges, pineapples and other fruits while avoiding bombs. Play with speed and precision!",
+    "dateOriginal": "2026-08-15",
+    "dateSource": "2026-12-19",
+    "size": "96154419",
+    "dependencies": [],
+    "instructionSteps": [
+      "Place FruitNinja.ini next to the executable to control mouse cursor visibility",
+      "ShowCursor=1 aka cursor visible over game",
+      "ShowCursor=0 aka cursor hidden"
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/Max-RM/FruitNinja"
+    ],
+    "architecture": "x86-64",
+    "installParameters": [],
+    "DownloadPath": "FruitNinja.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://cdn.brandfetch.io/id3WVpgqNY/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1745312028503",
+    "screenshots": [
+      "https://media.discordapp.net/attachments/1538082906365497425/1538082906679812127/IMG_20260815_121208_027.jpg?ex=6b277fd5&is=6b262e55&hm=b26acae2377d390d9b74e0b9857534fbf2e77b28efc16b4e36158d105e95d87d&format=png&width=2048&height=1352"
+    ],
+    "downloadUrl": "https://github.com/Max-RM/FruitNinja/releases/download/1.1.0.0_0/FruitNinja-win-x64.zip",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "fruit_ninja_arm32",
+    "name": "Fruit Ninja (arm32)",
+    "version": "1.1.0",
+    "author": "_max_rm",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "Fruit Ninja is an arcade game that challenges your slicing skills. Swipe to cut watermelons, oranges, pineapples and other fruits while avoiding bombs. Play with speed and precision!",
+    "dateOriginal": "2026-08-15",
+    "dateSource": "2026-12-19",
+    "size": "63229132",
+    "dependencies": [],
+    "instructionSteps": [
+      "Place FruitNinja.ini next to the executable to control mouse cursor visibility",
+      "ShowCursor=1 aka cursor visible over game",
+      "ShowCursor=0 aka cursor hidden"
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/Max-RM/FruitNinja"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "FruitNinja.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://cdn.brandfetch.io/id3WVpgqNY/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1745312028503",
+    "screenshots": [
+      "https://media.discordapp.net/attachments/1538082906365497425/1538082906679812127/IMG_20260815_121208_027.jpg?ex=6b277fd5&is=6b262e55&hm=b26acae2377d390d9b74e0b9857534fbf2e77b28efc16b4e36158d105e95d87d&format=png&width=2048&height=1352"
+    ],
+    "downloadUrl": "https://github.com/Max-RM/FruitNinja/releases/download/1.1.0.0_0/FruitNinja-win-arm.zip",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "fruit_ninja_arm64",
+    "name": "Fruit Ninja (arm64)",
+    "version": "1.1.0",
+    "author": "_max_rm",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "Fruit Ninja is an arcade game that challenges your slicing skills. Swipe to cut watermelons, oranges, pineapples and other fruits while avoiding bombs. Play with speed and precision!",
+    "dateOriginal": "2026-08-15",
+    "dateSource": "2026-12-19",
+    "size": "92274688",
+    "dependencies": [],
+    "instructionSteps": [
+      "Place FruitNinja.ini next to the executable to control mouse cursor visibility",
+      "ShowCursor=1 aka cursor visible over game",
+      "ShowCursor=0 aka cursor hidden"
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/Max-RM/FruitNinja"
+    ],
+    "architecture": "arm64",
+    "installParameters": [],
+    "DownloadPath": "FruitNinja.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://cdn.brandfetch.io/id3WVpgqNY/w/400/h/400/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1745312028503",
+    "screenshots": [
+      "https://media.discordapp.net/attachments/1538082906365497425/1538082906679812127/IMG_20260815_121208_027.jpg?ex=6b277fd5&is=6b262e55&hm=b26acae2377d390d9b74e0b9857534fbf2e77b28efc16b4e36158d105e95d87d&format=png&width=2048&height=1352"
+    ],
+    "downloadUrl": "https://github.com/Max-RM/FruitNinja/releases/download/1.1.0.0_0/FruitNinja-win-arm64.zip",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "gta_re3",
+    "name": "Grand Theft Auto III",
+    "version": "1.0.0",
+    "author": "vicenteinakicortes",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "this is a port for Windows RT 8.1 devices. i tested this on a Microsoft Lumia 435 with Windows RT 8.1 and Works fine but you can test with a Surface RT or another Windows RT 8.1. mouse is not working because i used XInput and is partially working. credits Rockstar Games and Take Two Interactive and Rockstar North for the game and copyright",
+    "dateOriginal": "2023-07-06",
+    "dateSource": "2026-12-19",
+    "size": "1288490188",
+    "dependencies": [],
+    "instructionSteps": [],
+    "isImmersive": false,
+    "links": [
+      "https://archive.org/details/grand-theft-auto-iii-re-3-windows-rt-8.1",
+      "https://github.com/vicenteicc2008/re3"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "re3.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "8.0",
+      "8.1",
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://github.com/Jai-JAP/re-GTA/raw/re3/res/images/logo_1024.png?raw=true",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/1521437/107704085-fbdabd00-6cbc-11eb-8406-8951a80ccb16.png",
+      "https://user-images.githubusercontent.com/1521437/107703339-cbdeea00-6cbb-11eb-8f0b-07daa105d470.png",
+      "https://user-images.githubusercontent.com/1521437/107703343-cd101700-6cbb-11eb-9ccd-012cb90524b7.png",
+      "https://user-images.githubusercontent.com/1521437/107703348-d00b0780-6cbb-11eb-8afd-054249c2b95e.png"
+    ],
+    "downloadUrl": "https://archive.org/download/grand-theft-auto-iii-re-3-windows-rt-8.1/Grand%20Theft%20Auto%20III%20%28re3%29%20Windows%20RT%208.1.zip",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "gta_revc",
+    "name": "Grand Theft Auto Vice City",
+    "version": "1.0.0",
+    "author": "vicenteinakicortes",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "i ported GTA Vice City (reVC) to Windows RT 8.1 and i tested the GTA VC on my Lumia 435 with Windows RT 8.1 and works, but mouse is not working because i used XInput and is partially working",
+    "dateOriginal": "2023-07-08",
+    "dateSource": "2026-12-19",
+    "size": "1288490188",
+    "dependencies": [],
+    "instructionSteps": [],
+    "isImmersive": false,
+    "links": [
+      "https://archive.org/details/grand-theft-auto-vice-city-re-vc-pc_202307",
+      "https://github.com/vizPilot/re3/tree/miami"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "reVC.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "8.0",
+      "8.1",
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://github.com/Jai-JAP/re-GTA/raw/reVC/res/images/logo_1024.png?raw=true",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/1521437/107714111-f84f3200-6ccc-11eb-902e-d757481d579a.png",
+      "https://user-images.githubusercontent.com/1521437/107714115-fa18f580-6ccc-11eb-9de5-eb4cd04865d3.png",
+      "https://user-images.githubusercontent.com/1521437/107714103-f38a7e00-6ccc-11eb-88a3-c8c2033c51d6.png",
+      "https://user-images.githubusercontent.com/1521437/107714106-f4bbab00-6ccc-11eb-96a9-13821d9b9684.png"
+    ],
+    "downloadUrl": "https://archive.org/download/grand-theft-auto-vice-city-re-vc-pc_202307/Grand%20Theft%20Auto%20Vice%20City%20%28reVC%29%20-%20PC.zip",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "mcpe_0.6.1",
+    "name": "MCPE 0.6.1 for WindowsRT",
+    "version": "0.6.1",
+    "author": "samyryu",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "A native port of Minecraft Pocket Edition v0.6.1 for Microsoft Surface RT and Windows RT 8.1 ARM32 devices, featuring native hardware acceleration via a custom Direct3D 11 backend, full touch and keyboard/mouse input, fixed multiplayer, and comprehensive quality-of-life improvements.",
+    "dateOriginal": "2026-09-27",
+    "dateSource": "2026-12-19",
+    "size": "8178892",
+    "dependencies": [],
+    "instructionSteps": [
+      "Copy the entire dist/ folder",
+      "Sign the MinecraftWinARM32_D3D11.exe file (use SignTool) for Windows RT",
+      "Launch MinecraftWinARM32_D3D11.exe"
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/SamuraiArtem/MCPE-0.6.1-WindowsRT"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "MinecraftWinARM32_D3D11.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "8.0",
+      "8.1",
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://i.pinimg.com/originals/06/61/3a/06613a867196ed6cbec45a736936647b.png",
+    "screenshots": [
+      "https://media.discordapp.net/attachments/1553670935175766096/1553670936136523777/9.png?ex=6b2784d0&is=6b263350&hm=5adb17e07d6f918b6b4c26ccfc1de4f46fda28f6973facf37876cff3e322e2ec&format=webp&quality=lossless"
+    ],
+    "downloadUrl": "https://cdn.discordapp.com/attachments/1553670935175766096/1553670936614539354/MCPE_WindowsRT.zip?ex=6b2784d1&is=6b263351&hm=4b0628b5e93149ebf5828a8a3ce021f68cda15ed067142218eba3cf3dc9a7942&",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "pvz_32",
+    "name": "Plants vs Zombies (win32)",
+    "version": "1.0.0",
+    "author": "_max_rm",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "Zombies are invading your home, and the only defense is your arsenal of plants! Armed with an alien nursery-worth of zombie-zapping plants like peashooters and cherry bombs, you'll need to think fast and plant faster to stop dozens of types of zombies dead in their tracks. UNTESTED COMPATIBLITY",
+    "dateOriginal": "2026-08-17",
+    "dateSource": "2026-12-19",
+    "size": "99405004",
+    "dependencies": [],
+    "instructionSteps": [],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/Max-RM/PlantsVsZombies"
+    ],
+    "architecture": "x86-32",
+    "installParameters": [],
+    "DownloadPath": "PvZ.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "7",
+      "8.0",
+      "8.1",
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://getdrawings.com/free-icon/plants-vs-zombies-icon-72.jpg",
+    "screenshots": [
+      "https://media.discordapp.net/attachments/1538939435536752670/1538939435901780120/IMG_20260817_205515_339.png?ex=6b2751c9&is=6b260049&hm=17ad3ffe8ede50e945f2aa840a4ea229c6f22c8231212c6c5ae9f40eba9293c6&format=png&quality=lossless",
+      "https://media.discordapp.net/attachments/1538939435536752670/1538939436321083552/IMG_20260817_205514_864.png?ex=6b2751c9&is=6b260049&hm=ed7b8d2b8145fea49f663e1b3ac51bf5489c37a418af59ca969b037fec21d3ec&format=png&quality=lossless",
+      "https://media.discordapp.net/attachments/1538939435536752670/1538939436711284756/IMG_20260817_205515_179.png?ex=6b2751c9&is=6b260049&hm=2e1c70a8bd279f14d46cfa456274635fc6348bca3c7933e0ce460e0ffc2e5717&format=png&quality=lossless"
+    ],
+    "downloadUrl": "https://github.com/Max-RM/PlantsVsZombies/releases/download/0.14.0/PvZ_win-x86.zip",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "pvz_64",
+    "name": "Plants vs Zombies",
+    "version": "1.0.0",
+    "author": "_max_rm",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "Zombies are invading your home, and the only defense is your arsenal of plants! Armed with an alien nursery-worth of zombie-zapping plants like peashooters and cherry bombs, you'll need to think fast and plant faster to stop dozens of types of zombies dead in their tracks. UNTESTED COMPATIBLITY",
+    "dateOriginal": "2026-08-17",
+    "dateSource": "2026-12-19",
+    "size": "99405004",
+    "dependencies": [],
+    "instructionSteps": [],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/Max-RM/PlantsVsZombies"
+    ],
+    "architecture": "x86-64",
+    "installParameters": [],
+    "DownloadPath": "PvZ.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "7",
+      "8.0",
+      "8.1",
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://getdrawings.com/free-icon/plants-vs-zombies-icon-72.jpg",
+    "screenshots": [
+      "https://media.discordapp.net/attachments/1538939435536752670/1538939435901780120/IMG_20260817_205515_339.png?ex=6b2751c9&is=6b260049&hm=17ad3ffe8ede50e945f2aa840a4ea229c6f22c8231212c6c5ae9f40eba9293c6&format=png&quality=lossless",
+      "https://media.discordapp.net/attachments/1538939435536752670/1538939436321083552/IMG_20260817_205514_864.png?ex=6b2751c9&is=6b260049&hm=ed7b8d2b8145fea49f663e1b3ac51bf5489c37a418af59ca969b037fec21d3ec&format=png&quality=lossless",
+      "https://media.discordapp.net/attachments/1538939435536752670/1538939436711284756/IMG_20260817_205515_179.png?ex=6b2751c9&is=6b260049&hm=2e1c70a8bd279f14d46cfa456274635fc6348bca3c7933e0ce460e0ffc2e5717&format=png&quality=lossless"
+    ],
+    "downloadUrl": "https://github.com/Max-RM/PlantsVsZombies/releases/download/0.14.0/PvZ_win-x64.zip",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "pvz_arm32",
+    "name": "Plants vs Zombies (ARM32)",
+    "version": "1.0.0",
+    "author": "_max_rm",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "Zombies are invading your home, and the only defense is your arsenal of plants! Armed with an alien nursery-worth of zombie-zapping plants like peashooters and cherry bombs, you'll need to think fast and plant faster to stop dozens of types of zombies dead in their tracks.",
+    "dateOriginal": "2026-08-17",
+    "dateSource": "2026-12-19",
+    "size": "136314880",
+    "dependencies": [],
+    "instructionSteps": [],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/Max-RM/PlantsVsZombies"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "PvZ.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "8.0",
+      "8.1",
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://getdrawings.com/free-icon/plants-vs-zombies-icon-72.jpg",
+    "screenshots": [
+      "https://media.discordapp.net/attachments/1538939435536752670/1538939435901780120/IMG_20260817_205515_339.png?ex=6b2751c9&is=6b260049&hm=17ad3ffe8ede50e945f2aa840a4ea229c6f22c8231212c6c5ae9f40eba9293c6&format=png&quality=lossless",
+      "https://media.discordapp.net/attachments/1538939435536752670/1538939436321083552/IMG_20260817_205514_864.png?ex=6b2751c9&is=6b260049&hm=ed7b8d2b8145fea49f663e1b3ac51bf5489c37a418af59ca969b037fec21d3ec&format=png&quality=lossless",
+      "https://media.discordapp.net/attachments/1538939435536752670/1538939436711284756/IMG_20260817_205515_179.png?ex=6b2751c9&is=6b260049&hm=2e1c70a8bd279f14d46cfa456274635fc6348bca3c7933e0ce460e0ffc2e5717&format=png&quality=lossless"
+    ],
+    "downloadUrl": "https://github.com/Max-RM/PlantsVsZombies/releases/download/0.14.0/PvZ_win-arm.zip",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "pvz_arm64",
+    "name": "Plants vs Zombies (ARM64)",
+    "version": "1.0.0",
+    "author": "_max_rm",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "Zombies are invading your home, and the only defense is your arsenal of plants! Armed with an alien nursery-worth of zombie-zapping plants like peashooters and cherry bombs, you'll need to think fast and plant faster to stop dozens of types of zombies dead in their tracks.",
+    "dateOriginal": "2026-08-17",
+    "dateSource": "2026-12-19",
+    "size": "99405004",
+    "dependencies": [],
+    "instructionSteps": [],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/Max-RM/PlantsVsZombies"
+    ],
+    "architecture": "arm64",
+    "installParameters": [],
+    "DownloadPath": "PvZ.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://getdrawings.com/free-icon/plants-vs-zombies-icon-72.jpg",
+    "screenshots": [
+      "https://media.discordapp.net/attachments/1538939435536752670/1538939435901780120/IMG_20260817_205515_339.png?ex=6b2751c9&is=6b260049&hm=17ad3ffe8ede50e945f2aa840a4ea229c6f22c8231212c6c5ae9f40eba9293c6&format=png&quality=lossless",
+      "https://media.discordapp.net/attachments/1538939435536752670/1538939436321083552/IMG_20260817_205514_864.png?ex=6b2751c9&is=6b260049&hm=ed7b8d2b8145fea49f663e1b3ac51bf5489c37a418af59ca969b037fec21d3ec&format=png&quality=lossless",
+      "https://media.discordapp.net/attachments/1538939435536752670/1538939436711284756/IMG_20260817_205515_179.png?ex=6b2751c9&is=6b260049&hm=2e1c70a8bd279f14d46cfa456274635fc6348bca3c7933e0ce460e0ffc2e5717&format=png&quality=lossless"
+    ],
+    "downloadUrl": "https://github.com/Max-RM/PlantsVsZombies/releases/download/0.14.0/PvZ_win-arm64.zip",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "rtdeck",
+    "name": "RTDeck",
+    "version": "0.1.0",
+    "author": "juliancz-a",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "RTDeck is a simple, two-way macro pad and Stream Deck clone system built entirely in Python. It pairs a Windows 11 (x64) PC Server with a Windows RT 8.1 (ARM32) Tablet Client (such as the original Microsoft Surface RT) over local TCP/IP sockets.",
+    "dateOriginal": "2026-08-09",
+    "dateSource": "2026-12-19",
+    "size": "10108272",
+    "dependencies": [],
+    "instructionSteps": [
+      "Download the pre-packaged portable bundle containing Python 3.12.4, compiled dependencies, PyInstaller, and the ARM32 bootloader directly from Link 2"
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/juliancz-a/RTDeck",
+      "https://files.open-rt.party/Software/dev/Python312-arm32.7z"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "RTDeck_arm32_0.1.0.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://avatars.githubusercontent.com/u/46174079?v=4",
+    "screenshots": [
+      "https://github.com/juliancz-a/RTDeck/raw/main/assets/client_arm32_example.png"
+    ],
+    "downloadUrl": "https://github.com/juliancz-a/RTDeck/releases/download/0.1.0/RTDeck_arm32_0.1.0.exe",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "rtdeck_server",
+    "name": "RTDeck Servevr",
+    "version": "0.1.0",
+    "author": "juliancz-a",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "RTDeck is a simple, two-way macro pad and Stream Deck clone system built entirely in Python. It pairs a Windows 11 (x64) PC Server with a Windows RT 8.1 (ARM32) Tablet Client (such as the original Microsoft Surface RT) over local TCP/IP sockets. This is the server to run on your main PC",
+    "dateOriginal": "2026-08-09",
+    "dateSource": "2026-12-19",
+    "size": "10108272",
+    "dependencies": [],
+    "instructionSteps": [
+      "Download Python 3.10+",
+      "Install these: pip install customtkinter Pillow pyautogui psutil pywin32 pycaw comtypes winsdk pywinstyles"
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/juliancz-a/RTDeck"
+    ],
+    "architecture": "x86-64",
+    "installParameters": [],
+    "DownloadPath": "RTDeckServer_x64_0.1.0.exe",
+    "fileType": "exe",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://avatars.githubusercontent.com/u/46174079?v=4",
+    "screenshots": [
+      "https://github.com/juliancz-a/RTDeck/raw/main/assets/gui_server_example.png"
+    ],
+    "downloadUrl": "https://github.com/juliancz-a/RTDeck/releases/download/0.1.0/RTDeckServer_x64_0.1.0.exe",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "srb2k",
+    "name": "Sonic Robo Blast 2 Kart",
+    "version": "1.0.0",
+    "author": "breakgimme",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "READ INSTRUCTION STEPS. SRB2Kart-Saturn is a modification of SRB2Kart with a focus on new Features, Fixes, Optimizations and general Improvements, all while retaining 100% compatibility with vanilla SRB2Kart. SRB2Kart is a kart racing mod based on the 3D Sonic the Hedgehog fangame Sonic Robo Blast 2, based on a modified version of Doom Legacy.",
+    "dateOriginal": "2026-09-21",
+    "dateSource": "2026-12-19",
+    "size": "8136949",
+    "dependencies": [
+      "https://github.com/STJr/Kart-Public/releases/download/v1.6/AssetsLinuxOnly.zip",
+      "https://github.com/Indev450/SRB2Kart-Saturn/releases/download/v10/Saturn-Extra-Files-v10.zip"
+    ],
+    "instructionSteps": [
+      "Download and extract alongside the game files the Link 1 and Link 2",
+      "To run it on RT 8.1 you might need also Link 3",
+      "Only for testing, to remove: I've put them in Dependencies, look at what happens"
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/Indev450/SRB2Kart-Saturn/releases/download/v10/Saturn-Extra-Files-v10.zip",
+      "https://github.com/STJr/Kart-Public/releases/download/v1.6/AssetsLinuxOnly.zip",
+      "https://github.com/armdevvel/mxe-SHARED/blob/master/resources/WinUCRT.zip"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "srb2kart-saturn_32bit.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "8.0",
+      "8.1",
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://images.launchbox-app.com/631e89e2-83f2-4610-a7c9-4ce636cd088c.png",
+    "screenshots": [
+      "https://media.discordapp.net/attachments/1551643905508773998/1551643905878138971/srb2kart.PNG?ex=6b27653f&is=6b2613bf&hm=76634eb337f5904ac2d5ce2b35c0898ec975a3b27e974d5cc772190793a5a5bc&format=webp&quality=lossless"
+    ],
+    "downloadUrl": "https://cdn.discordapp.com/attachments/1551643905508773998/1551643906310148206/srb2kart-saturn.zip?ex=6b27653f&is=6b2613bf&hm=7d8a4ad175bded6ccf24c1cf9fe54562d5540c74e8bfd1f24107cbe31db1834d&",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "tailgate",
+    "name": "Tailgate",
+    "version": "1.0.0",
+    "author": "trungnt2910",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Tools",
+    "description": "Tailgate is a Tailscale client written in portable C++. It aims to support platforms where Go is not available.",
+    "dateOriginal": "2026-10-03",
+    "dateSource": "2026-12-19",
+    "size": "22754099",
+    "dependencies": [],
+    "instructionSteps": [],
+    "isImmersive": true,
+    "links": [
+      "https://discord.com/invite/Rd2eKXTATY",
+      "https://github.com/trungnt2910/tailgate"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "Tailgate.appx",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://github.com/trungnt2910/tailgate/raw/master/res/logo.svg",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/1521437/107714111-f84f3200-6ccc-11eb-902e-d757481d579a.png",
+      "https://user-images.githubusercontent.com/1521437/107714115-fa18f580-6ccc-11eb-9de5-eb4cd04865d3.png",
+      "https://user-images.githubusercontent.com/1521437/107714103-f38a7e00-6ccc-11eb-88a3-c8c2033c51d6.png",
+      "https://user-images.githubusercontent.com/1521437/107714106-f4bbab00-6ccc-11eb-96a9-13821d9b9684.png"
+    ],
+    "downloadUrl": "https://cdn.discordapp.com/attachments/1555944555055153202/1555944556673896498/tailgate-uwp-armv7-Release.zip?backend=b2&ex=6b27388a&is=6b25e70a&hm=3a30fe36fb18dd0705abe8b406f9bf8c21bb96619a72356b505c460a38983e0f&",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
+    "id": "teeworlds",
+    "name": "Teeworlds",
+    "version": "0.6.5",
+    "author": "samyryu",
+    "uploader": "fratta",
+    "source": "openrt_discord_fratta",
+    "category": "Games",
+    "description": "A native port of Teeworlds v0.6.5 for Microsoft Surface RT and Windows RT 8.1 ARM32 devices, featuring OpenGL rendering over Direct3D 9 via SciTech GLDirect 5.0, client and dedicated server builds, custom RCON commands, and tailored rendering fixes for Tegra 3.",
+    "dateOriginal": "2026-09-25",
+    "dateSource": "2026-12-19",
+    "size": "14994636",
+    "dependencies": [],
+    "instructionSteps": [
+      "Copy the entire dist/ folder",
+      "Sign teeworlds.exe and teeworlds_server.exe files",
+      "Launch teeworlds.exe"
+    ],
+    "isImmersive": false,
+    "links": [
+      "https://github.com/SamuraiArtem/teeworlds-0.6.5-windowsrt"
+    ],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "teeworlds.exe",
+    "fileType": "zip",
+    "uninstallParameters": [],
+    "isPortable": true,
+    "compatibility": [
+      "8.0",
+      "8.1",
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f35be703-4bae-462c-9894-764e52ad0659/d3k4nmu-d8798e5e-220d-4bc4-b9af-adabc94c1183.png/v1/fill/w_256,h_256/teeworlds_icon_by_alucryd_d3k4nmu-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MjU2IiwicGF0aCI6IlwvZlwvZjM1YmU3MDMtNGJhZS00NjJjLTk4OTQtNzY0ZTUyYWQwNjU5XC9kM2s0bm11LWQ4Nzk4ZTVlLTIyMGQtNGJjNC1iOWFmLWFkYWJjOTRjMTE4My5wbmciLCJ3aWR0aCI6Ijw9MjU2In1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.k6O6famUu53hwp1umFfbYfSPkcAFdrNtSJH-bUdJhRE",
+    "screenshots": [
+      "https://cdn.discordapp.com/attachments/1552915956110467132/1552915957360627752/photo_3_2026-09-25_16-32-27.jpg?ex=6b2768b0&is=6b261730&hm=7247bdeafe315ba18dfd650063987c508dbf11fd8426e5b9bcff0710a38fc01a&",
+      "https://cdn.discordapp.com/attachments/1552915956110467132/1552915959340335225/photo_1_2026-09-25_16-32-27.jpg?ex=6b2768b0&is=6b261730&hm=3093f7b4a746ff8d473044ba4dd8837e9dcca83a642325e2811957563bd82ae2&",
+      "https://cdn.discordapp.com/attachments/1552915956110467132/1552915960321679471/photo_2_2026-09-25_16-32-27.jpg?ex=6b2768b0&is=6b261730&hm=2f88d53fb911215d2f3408108da32d9d094e1ed91f68c77fea075354e8af5992&"
+    ],
+    "downloadUrl": "https://cdn.discordapp.com/attachments/1552915956110467132/1552915961269588028/teeworlds_0.6.5_winrt.zip?ex=6b2768b0&is=6b261730&hm=5274c6a47c588d43aea32ae2d6190e24147f14e9c03afaf0a2e93b14c8976b10&",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
   }
 ]
