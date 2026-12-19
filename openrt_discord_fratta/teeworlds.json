@@ -27,7 +27,7 @@
   "fileType": "zip",
   "uninstallParameters": [
   ],
-  "isPortable": yes,
+  "isPortable": true,
   "compatibility": [
     "8.0",
     "8.1",
