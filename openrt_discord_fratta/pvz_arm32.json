@@ -21,7 +21,7 @@
   "architecture": "arm32",
   "installParameters": [
   ],
-  "DownloadPath": "PvZ_win-arm.zip",
+  "DownloadPath": "PvZ.exe",
   "fileType": "zip",
   "uninstallParameters": [
   ],
