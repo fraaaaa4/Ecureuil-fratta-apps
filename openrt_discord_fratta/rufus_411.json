@@ -1,0 +1,43 @@
+{
+  "id": "rufus_411_rt",
+  "name": "Rufus 4.11",
+  "version": "4.11",
+  "author": "kristibek",
+  "uploader": "fratta",
+  "source": "openrt_discord_fratta",
+  "category": "Tools",
+  "description": "Rufus is a free and open source utility that helps format and create bootable USB flash drives from bootable ISOs. It supports Windows, Linux, UEFI and other systems, and can be used for various purposes such as installation, repair or low-level work.",
+  "dateOriginal": "2025-10-04",
+  "dateSource": "2026-12-19",
+  "size": "4791992",
+  "dependencies": [
+  ],
+  "instructionSteps": [
+  ],
+  "isImmersive": false,
+  "links": [
+    "https://github.com/wmjb/rufus"
+  ],
+  "architecture": "arm32",
+  "installParameters": [
+  ],
+  "DownloadPath": "rufus_4.11.exe",
+  "fileType": "exe",
+  "uninstallParameters": [
+  ],
+  "isPortable": true,
+  "compatibility": [
+    "8.1",
+    "10",
+    "11"
+  ],
+  "iconUrl": "https://rufus.ie/pics/rufus-128.png",
+  "screenshots": [
+    "https://media.discordapp.net/attachments/1396560130543190106/1396560131071803412/Screenshot_1.png?ex=6b27763a&is=6b2624ba&hm=9f727498e25e2d609720b5ebe232cd59298781c80fc5ad416ac661cd82ec8b28&format=png&quality=lossless"
+  ],
+  "downloadUrl": "https://cdn.discordapp.com/attachments/1396560130543190106/1424043170823667732/rufus_4.11.exe?ex=6b27e88d&is=6b26970d&hm=c772dbfec6e5b909d25c1f9950d46a3f4c859ac691930f81530aec326259d443&",
+  "language": [
+    "en-US"
+  ],
+  "isTrial": false
+}
