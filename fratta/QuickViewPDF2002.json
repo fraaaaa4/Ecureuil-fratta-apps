@@ -25,5 +25,6 @@
   "screenshots": ["https://user-images.githubusercontent.com/87281326/223881508-c48b52c8-45c0-4ce7-a4f7-ca1837197644.png", "https://user-images.githubusercontent.com/87281326/223881694-6553b6a2-f668-4720-adda-bdecb557dd45.png", "https://user-images.githubusercontent.com/87281326/223881810-64afcb58-ba70-4d0c-b31f-0df4159721f3.png"],
   "downloadUrl": "https://github.com/fraaaaa4/quickviewpdf2002/releases/download/2002/PDFView.zip",
   "language": ["en-US"],
-  "isTrial": false
+  "isTrial": false,
+  "isAI": false
 }
