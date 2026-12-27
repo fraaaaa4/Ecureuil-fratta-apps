@@ -2035,7 +2035,8 @@
     "language": [
       "en-US"
     ],
-    "isTrial": false
+    "isTrial": false,
+    "isAI": false
   },
   {
     "id": "angry_birds_32",
