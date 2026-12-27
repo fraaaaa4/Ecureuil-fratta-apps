@@ -25,5 +25,6 @@
   "screenshots": ["https://github.com/fraaaaa4/LocalSend32/blob/localsendRT/Screenshots/1.png?raw=true", "https://github.com/fraaaaa4/LocalSend32/blob/localsendRT/Screenshots/2.png?raw=true", "https://github.com/fraaaaa4/LocalSend32/blob/localsendRT/Screenshots/3.png?raw=true"],
   "downloadUrl": "https://github.com/fraaaaa4/LocalSend32/releases/download/2.0.0/LocalSend32.exe",
   "language": ["en-US, it-IT, ch-ZN"],
-  "isTrial": false
+  "isTrial": false,
+  "isAI": true
 }
