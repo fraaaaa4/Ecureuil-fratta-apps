@@ -8,7 +8,7 @@
   "category": "Debug build of the .NET Core 2.2 framework package for UWP apps, containing unoptimized libraries and debugging support.",
   "dateOriginal": "2024-06-08",
   "dateSource": "2026-12-27",
-  "size": "8089",
+  "size": "7235174",
   "dependencies": [],
   "instructionSteps": [],
   "isImmersive": false,
