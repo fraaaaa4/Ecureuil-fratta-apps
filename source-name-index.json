@@ -3134,7 +3134,10 @@
     "author": "Microsoft",
     "uploader": "fratta",
     "source": "openrt_dep_fratta",
-    "category": "AppX dependency package providing Microsoft's XAML advertising SDK controls for displaying ads in UWP/Store apps.",
+    "category": [
+      "Dependencies"
+    ],
+    "description": "AppX dependency package providing Microsoft's XAML advertising SDK controls for displaying ads in UWP/Store apps.",
     "dateOriginal": "2024-06-09",
     "dateSource": "2026-12-27",
     "size": "1677721",
