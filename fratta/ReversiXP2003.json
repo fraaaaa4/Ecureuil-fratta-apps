@@ -25,5 +25,6 @@
   "screenshots": ["https://user-images.githubusercontent.com/87281326/223880290-4408017c-16ee-45f7-85a6-42cfefb111c5.png"],
   "downloadUrl": "https://github.com/fraaaaa4/ReversiXP2003/releases/download/Reversi2002/Reversi.7z",
   "language": ["en-US"],
-  "isTrial": false
+  "isTrial": false,
+  "isAI": false
 }
