@@ -21,7 +21,7 @@
   "uninstallParameters": [],
   "isPortable": false,
   "compatibility": ["8.0", "8.1", "10"],
-  "iconUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Microsoft_.NET_logo.svg/3840px-Microsoft_.NET_logo.svg.png?utm_source=it.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+  "iconUrl": "https://ppolyzos.com/wp-content/uploads/2016/08/nuget.png",
   "screenshots": [],
   "downloadUrl": "https://files.open-rt.party/Software/Dependencies/dotnet8/Microsoft.NETCore.App.Ref.8.0.6.nupkg",
   "language": ["en-US"],
