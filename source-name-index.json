@@ -2541,7 +2541,8 @@
     "language": [
       "en-US"
     ],
-    "isTrial": false
+    "isTrial": false,
+    "isAI": false
   },
   {
     "id": "pvz_32",
@@ -2584,7 +2585,8 @@
     "language": [
       "en-US"
     ],
-    "isTrial": false
+    "isTrial": false,
+    "isAI": false
   },
   {
     "id": "pvz_64",
