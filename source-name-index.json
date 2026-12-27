@@ -545,7 +545,8 @@
     "language": [
       "en-US"
     ],
-    "isTrial": false
+    "isTrial": false,
+    "isAI": true
   },
   {
     "id": "7zip",
