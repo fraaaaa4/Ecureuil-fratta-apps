@@ -3881,7 +3881,10 @@
     "author": "Microsoft",
     "uploader": "fratta",
     "source": "openrt_dep_fratta",
-    "category": "ARM AppX package for the Microsoft Store Engagement framework, enabling features like feedback, notifications, and analytics in Store apps.",
+    "category": [
+      "Dependencies"
+    ],
+    "description": "ARM AppX package for the Microsoft Store Engagement framework, enabling features like feedback, notifications, and analytics in Store apps.",
     "dateOriginal": "2024-06-09",
     "dateSource": "2026-12-27",
     "size": "257740",
@@ -3899,7 +3902,7 @@
       "10",
       "11"
     ],
-    "iconUrl": "https://static.wikia.nocookie.net/logopedia/images/8/88/AppInstaler3DMetro.PNG/revision/latest?cb=20250804155450",
+    "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Windows_Package_Manager_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
     "screenshots": [],
     "downloadUrl": "https://files.open-rt.party/Software/Dependencies/Microsoft.Services.Store.Engagement.ARM.10.0.appx",
     "language": [
