@@ -8,7 +8,7 @@
   "category": "Release build of the .NET Core 2.2 runtime package required to run UWP apps built against .NET Core 2.2.",
   "dateOriginal": "2024-06-08",
   "dateSource": "2026-12-27",
-  "size": "7372",
+  "size": "7549747",
   "dependencies": [],
   "instructionSteps": [],
   "isImmersive": false,
