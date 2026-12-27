@@ -3423,7 +3423,10 @@
     "author": "Microsoft",
     "uploader": "fratta",
     "source": "openrt_dep_fratta",
-    "category": "NuGet package containing hostpolicy, responsible for reading .runtimeconfig.json and .deps.json files and configuring application startup.",
+    "category": [
+      "Dependencies"
+    ],
+    "description": "NuGet package containing hostpolicy, responsible for reading .runtimeconfig.json and .deps.json files and configuring application startup.",
     "dateOriginal": "2024-07-30",
     "dateSource": "2026-12-27",
     "size": "256512",
