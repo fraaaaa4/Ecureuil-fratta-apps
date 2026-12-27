@@ -47,7 +47,8 @@
     "language": [
       "en-US, it-IT, ch-ZN"
     ],
-    "isTrial": false
+    "isTrial": false,
+    "isAI": true
   },
   {
     "id": "localsendARM",
