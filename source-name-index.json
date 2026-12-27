@@ -2074,7 +2074,8 @@
     "language": [
       "en-US"
     ],
-    "isTrial": false
+    "isTrial": false,
+    "isAI": false
   },
   {
     "id": "angry_birds_64",
@@ -2112,7 +2113,8 @@
     "language": [
       "en-US"
     ],
-    "isTrial": false
+    "isTrial": false,
+    "isAI": false
   },
   {
     "id": "angry_birds_arm32",
