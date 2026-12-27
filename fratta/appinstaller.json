@@ -25,5 +25,6 @@
   "screenshots": [],
   "downloadUrl": "https://github.com/fraaaaa4/Ecureuil-fratta-apps/raw/refs/heads/main/Desktop%20App%20Installer.zip.zip",
   "language": ["en-US", "ch-ZN"],
-  "isTrial": false
+  "isTrial": false,
+  "isAI": false
 }
