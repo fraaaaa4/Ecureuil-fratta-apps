@@ -23,7 +23,7 @@ jobs:
 
       - name: Build catalog
         run: |
-          jq -s '.' fratta/*.json openrt_fratta/*.json openrt_discord_fratta/*.json > source-name-index.json
+          jq -s '.' fratta/*.json openrt_fratta/*.json openrt_discord_fratta/*.json openrt_dep_fratta/*.json > source-name-index.json
 
       - name: Commit and push
         run: |
