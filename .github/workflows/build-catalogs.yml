@@ -9,6 +9,7 @@ on:
       - 'fratta/**'
       - 'openrt_fratta/**'
       - 'openrt_discord_fratta/**'
+      - 'openrt_dep_fratta/**'
 
 permissions:
   contents: write
