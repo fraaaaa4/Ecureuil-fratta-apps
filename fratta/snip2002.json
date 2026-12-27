@@ -25,5 +25,6 @@
   "screenshots": ["https://user-images.githubusercontent.com/87281326/214866872-37055704-0f94-4fb7-90ba-92cf890de757.png", "https://user-images.githubusercontent.com/87281326/214867317-854c9624-1c5f-4bb1-adc3-84aaaa62f106.png", "https://user-images.githubusercontent.com/87281326/214871965-dbfa519e-ef4e-4bc0-9aab-c21e40670ab1.png"],
   "downloadUrl": "https://github.com/fraaaaa4/snip2002/releases/download/main/Release.zip",
   "language": ["en-US"],
-  "isTrial": false
+  "isTrial": false,
+  "isAI": false
 }
