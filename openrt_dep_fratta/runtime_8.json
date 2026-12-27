@@ -9,7 +9,7 @@
   "description": "Core .NET 8 runtime (CLR, base class libraries, and dotnet.exe) for win-arm, serving as the main package to run console or server .NET 8 apps.",
   "dateOriginal": "2024-07-30",
   "dateSource": "2026-12-27",
-  "size": "5033164",
+  "size": "21600665",
   "dependencies": [],
   "instructionSteps": [],
   "isImmersive": false,
