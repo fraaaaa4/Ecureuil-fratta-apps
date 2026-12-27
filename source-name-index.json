@@ -3068,7 +3068,10 @@
     "author": "Microsoft",
     "uploader": "fratta",
     "source": "openrt_dep_fratta",
-    "category": "WinUI 2.3 XAML library package providing modern Fluent Design UI controls and styles for UWP apps.",
+    "category": [
+      "Dependencies"
+    ],
+    "description": "WinUI 2.3 XAML library package providing modern Fluent Design UI controls and styles for UWP apps.",
     "dateOriginal": "2024-09-19",
     "dateSource": "2026-12-27",
     "size": "3250585",
