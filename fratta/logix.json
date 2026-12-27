@@ -25,5 +25,6 @@
   "screenshots": ["https://raw.githubusercontent.com/fraaaaa4/logix/refs/heads/testfire/1.png"],
   "downloadUrl": "https://github.com/fraaaaa4/logix/releases/download/testfire-30-04/Debug.zip",
   "language": ["en-US"],
-  "isTrial": false
+  "isTrial": false,
+  "isAI": false
 }
