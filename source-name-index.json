@@ -205,7 +205,8 @@
     "language": [
       "en-US"
     ],
-    "isTrial": false
+    "isTrial": false,
+    "isAI": false
   },
   {
     "id": "reversiXP2003",
@@ -256,7 +257,8 @@
     "language": [
       "en-US"
     ],
-    "isTrial": false
+    "isTrial": false,
+    "isAI": false
   },
   {
     "id": "appInstaller",
@@ -294,7 +296,8 @@
       "en-US",
       "ch-ZN"
     ],
-    "isTrial": false
+    "isTrial": false,
+    "isAI": false
   },
   {
     "id": "clock2002",
