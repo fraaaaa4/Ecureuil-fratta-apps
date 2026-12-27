@@ -3098,6 +3098,42 @@
     "isTrial": false
   },
   {
+    "id": "UI_XAML_2.4",
+    "name": "Microsoft.UI.Xaml.2.4",
+    "version": "2.4",
+    "author": "Microsoft",
+    "uploader": "fratta",
+    "source": "openrt_dep_fratta",
+    "category": [
+      "Dependencies"
+    ],
+    "description": "WinUI 2.4 XAML library package providing modern Fluent Design UI controls and styles for UWP apps.",
+    "dateOriginal": "2024-09-19",
+    "dateSource": "2026-12-27",
+    "size": "3355443",
+    "dependencies": [],
+    "instructionSteps": [],
+    "isImmersive": false,
+    "links": [],
+    "architecture": "arm32",
+    "installParameters": [],
+    "DownloadPath": "Microsoft.UI.Xaml.2.4.appx",
+    "fileType": "appx",
+    "uninstallParameters": [],
+    "isPortable": false,
+    "compatibility": [
+      "10",
+      "11"
+    ],
+    "iconUrl": "https://static.wikia.nocookie.net/logopedia/images/8/88/AppInstaler3DMetro.PNG/revision/latest?cb=20250804155450",
+    "screenshots": [],
+    "downloadUrl": "https://files.open-rt.party/Software/Dependencies/Microsoft.UI.Xaml.2.4.appx",
+    "language": [
+      "en-US"
+    ],
+    "isTrial": false
+  },
+  {
     "id": "UI_XAML_2",
     "name": "Microsoft.UI.Xaml.2.0",
     "version": "2.0",
