@@ -1063,7 +1063,8 @@
     "language": [
       "en-US"
     ],
-    "isTrial": false
+    "isTrial": false,
+    "isAI": false
   },
   {
     "id": "mgba",
@@ -1106,7 +1107,8 @@
     "language": [
       "en-US"
     ],
-    "isTrial": false
+    "isTrial": false,
+    "isAI": false
   },
   {
     "id": "moonlight",
