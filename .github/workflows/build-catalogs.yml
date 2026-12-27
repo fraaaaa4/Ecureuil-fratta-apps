@@ -1,5 +1,5 @@
 name: Generate App Catalog
-
+ 
 on:
   workflow_dispatch: #
   push:
